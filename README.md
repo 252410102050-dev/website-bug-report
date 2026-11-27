@@ -1,16 +1,15 @@
 Judul: Broken Access Control - Bisa memilih/membeli nilai matkul yang tidak diampu
 
 Deskripsi:
-Saat menjelajahi fitur reward/quest di web bLecturer, saya menemukan bahwa 
-saya bisa memilih/menukar nilai untuk matkul "Keamanan Siber", padahal saya 
-hanya mengampu matkul "Pemrograman Berbasis Web" dan "Dasar-Dasar Keamanan 
-Informasi". Sistem ini tersinkron otomatis dengan akun UNEJ, sehingga 
-berpotensi mengubah nilai akademik resmi untuk matkul yang tidak saya ambil.
+Waktu saya mau lihat harga2 di marketplace, saya menemukan nilai untuk matkul
+"Keamanan Siber", padahal saya tidak menempuh matkul tersebut.
+Jadi menurut saya ini berpotensi mengubah nilai akademik
+resmi untuk matkul yang tidak saya ambil (takutnya kepencet gitu pak).
 
 1. Login ke https://diksy.ilkom.unej.ac.id menggunakan akun UNEJ
 2. Buka halaman "Marketplace"
 3. Pada daftar matkul yang tersedia untuk ditukar nilai, matkul "Keamanan Siber" 
-   ikut muncul sebagai pilihan, padahal saya tidak terdaftar/mengampu matkul 
+   ikut muncul sebagai pilihan, padahal saya tidak menempuh matkul 
    tersebut.
 
 Dampak:
