@@ -22,4 +22,4 @@ Perlu validasi server-side untuk memastikan matkul yang bisa dipilih/ditukar
 sesuai dengan matkul yang benar-benar diampu mahasiswa tersebut (cek enrollment 
 sebelum transaksi diproses).
 
-Lampiran: ![Bukti screenshot](images/20261127000551.png)
+Lampiran: ![Bukti screenshot](images/20261127133125.png)
